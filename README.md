@@ -105,16 +105,6 @@ I believe maintaining peak performance requires balance outside the monitor.
 * 🍳 **Refresh:** Cooking signature dishes (Braised Short Rib Kimchi Stew, Spicy Braised Chicken) for my team and friends.
 
 ---
-
-<div align="center">
-  <a href="https://github.com/anuraghazra/github-readme-stats">
-    <img height="180" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=radical" />
-  </a>
-  <a href="https://github.com/anuraghazra/github-readme-stats">
-    <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=radical" />
-  </a>
-</div>
-
 <br>
 
 <div align="center">
